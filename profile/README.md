@@ -1,12 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4ECFF,50:FFD1E8,100:FFF1B8&height=200&section=header&text=CypherMonkey%20Labs&fontColor=5B4B8A&fontSize=52&fontAlignY=36&desc=🧪%20Free%20labs%20for%20voice%2C%20contact%20center%2C%20AI%20%26%20language%20—%20open%20to%20everyone&descSize=17&descAlignY=60" width="100%" alt="CypherMonkey Labs — free labs for voice, contact center, AI and language">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4ECFF,50:FFD1E8,100:FFF1B8&height=200&section=header&text=CypherMonkey%20Labs&fontColor=5B4B8A&fontSize=52&fontAlignY=36&desc=Free%20labs%20for%20exploring%2C%20learning%20and%20sharing&descSize=17&descAlignY=60" width="100%" alt="CypherMonkey Labs — free labs for voice, contact center, AI and language">
 
-<a href="https://cyphermonkeylabs.com"><img src="https://img.shields.io/badge/site-cyphermonkeylabs.com-FFB5D8?style=for-the-badge&logo=googlechrome&logoColor=5B4B8A&labelColor=FFF4FB" alt="site: cyphermonkeylabs.com"></a>
-<a href="https://github.com/orgs/CypherMonkeyLabs/repositories"><img src="https://img.shields.io/badge/public%20repos-22-B5D8FF?style=for-the-badge&logo=github&logoColor=5B4B8A&labelColor=FFF4FB" alt="public repos: 22"></a>
-<a href="https://cyphermonkeylabs.com"><img src="https://img.shields.io/badge/live%20apps-21%20%C2%B7%20HTTP%20200-C8F7C5?style=for-the-badge&labelColor=FFF4FB" alt="live apps: 21 · HTTP 200"></a>
-<a href="https://cyphermonkeylabs.com"><img src="https://img.shields.io/badge/price-free-FFE7A8?style=for-the-badge&labelColor=FFF4FB" alt="price: free"></a>
-<a href="https://cyphermonkeylabs.com"><img src="https://img.shields.io/badge/works-offline-E2D1FF?style=for-the-badge&labelColor=FFF4FB" alt="works: offline"></a>
+<a href="https://cyphermonkeylabs.com"><img src="https://img.shields.io/badge/cyphermonkeylabs.com-FFD6EA?style=flat&labelColor=FFD6EA" alt="cyphermonkeylabs.com"></a>
+<a href="https://github.com/orgs/CypherMonkeyLabs/repositories"><img src="https://img.shields.io/badge/all%20repositories-D6E8FF?style=flat&labelColor=D6E8FF" alt="all repositories"></a>
 
 <sub>📞 voice · ☎️ contact center · 🤖 AI · 🐍 Python · 🕉️ Sanskrit · 🎓 learning by building</sub>
 
@@ -16,11 +13,11 @@
 
 ## 🐒 About
 
-**CypherMonkey Labs** is the open lab of **[Cypher Monkey](https://github.com/cipher0x9)** — a lifelong student and builder with roots in
-systems, networking, voice and contact center. Every lab is a **free, static, no-install study app** with its own repo.
-AI projects are home-lab prototypes (**LAB**).
+**CypherMonkey Labs** is where **[Cypher Monkey](https://github.com/cipher0x9)**, a lifelong student, shares what he learns about
+systems, networking, voice and contact center. Each lab is a **free, no-install study app** that you can open at your own pace.
+AI projects are home-lab explorations (**LAB**).
 
-## 🗺️ Catalog — all 22 public repositories
+## 🗺️ The labs
 
 ### 📞 Contact Center & Telephony Labs  <sub>(14)</sub>
 
@@ -64,15 +61,15 @@ AI projects are home-lab prototypes (**LAB**).
 | **🌐 cyphermonkeylabs.com** | The public website (built output) that hosts every lab | [🚀 Open](https://cyphermonkeylabs.com/) | [📦 cyphermonkeylabs.github.io](https://github.com/CypherMonkeyLabs/cyphermonkeylabs.github.io) |
 | **🐒 .github** | This organization profile, security policy and defaults | — | [📦 .github](https://github.com/CypherMonkeyLabs/.github) |
 
-> ✅ Every live link above was checked on **2026-12-12** and returned **HTTP 200**.
+> 🔗 Every live link above was checked on 2026-12-12.
 
-## 🌟 How the labs work
+## 🌱 How the labs work
 
 | 🧭 Concept first | 🧪 Hands-on | 📴 Offline | 🆓 Free |
 |---|---|---|---|
 | Ecosystem maps and diagrams before clicks | Quizzes, flashcards and simulators | Static pages, no install, no account | No paywall, no tracking for lessons |
 
-## 🤝 Contribute & stay safe
+## 🤝 Questions & corrections
 
 - 🐛 Found a bug or typo? Open an issue in the lab's repo.
 - 🛡️ Security: see [SECURITY.md](https://github.com/CypherMonkeyLabs/.github/blob/main/SECURITY.md) — never post real secrets in issues.
